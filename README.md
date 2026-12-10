@@ -23,7 +23,7 @@ run()
 
 ## Рисунок
 
-![Експеримент 1](screen1.png)
+![Експеримент 1](screenshot1.png)
 
 ## Відповіді
 
@@ -61,11 +61,11 @@ run(noise_level=1e-6, learning_rate=0.4)
 
 ### 2a
 
-![Експеримент 2a](screen2.png)
+![Експеримент 2a](screenshot2.png)
 
 ### 2d
 
-![Експеримент 2d](screen3.png)
+![Експеримент 2d](screenshot3.png)
 
 ## Відповіді
 
@@ -107,7 +107,7 @@ run(noise_level=5e-5)
 
 ## Рисунок
 
-![Експеримент 3c](screen4.png)
+![Експеримент 3c](screenshot4.png)
 
 ## Відповіді
 
@@ -141,7 +141,7 @@ run(noise_level=1e-6, initial_guess=[-500000, -500000])
 
 ## Рисунок
 
-![Експеримент 4c](screen5.png)
+![Експеримент 4c](screenshot5.png)
 
 ## Відповіді
 
@@ -193,11 +193,11 @@ run(noise_level=1e-6, true_position=[45000, -135000], max_iterations=1000000)
 
 ### 5a
 
-![Експеримент 5a](screen6.png)
+![Експеримент 5a](screenshot6.png)
 
 ### 5b
 
-![Експеримент 5b](screen7.png)
+![Експеримент 5b](screenshot7.png)
 
 ## Відповіді
 
